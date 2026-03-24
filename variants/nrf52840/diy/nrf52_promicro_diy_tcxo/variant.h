@@ -157,7 +157,7 @@ NRF52 PRO MICRO PIN ASSIGNMENT
 #define LR11X0_DIO_AS_RF_SWITCH
 #endif
 
-// #define SX126X_MAX_POWER 8 set this if using a high-power board!
+#define SX126X_MAX_POWER 8
 
 /*
 On the SX1262, DIO3 sets the voltage for an external TCXO, if one is present. If one is not present, use TCXO_OPTIONAL to try both
